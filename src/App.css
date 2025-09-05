@@ -1,0 +1,145 @@
+/* General Layout */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #eef2ff, #ffffff);
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4338ca;
+}
+
+.nav button {
+  margin-left: 16px;
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  color: #4338ca;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav button:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  background: #4338ca;
+  color: #fff;
+  border-radius: 8px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 48px 16px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.hero p {
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+.primary-btn {
+  background: #4338ca;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-btn:hover {
+  background: #3730a3;
+}
+
+/* Mentor Section */
+.mentors-section {
+  margin: 48px auto;
+  max-width: 960px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.mentor-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.mentor-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.skill {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.rate {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #4338ca;
+}
+
+.rating {
+  color: #f59e0b;
+  margin: 4px 0;
+}
+
+/* Footer */
+.footer {
+  margin-top: 64px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
